@@ -63,6 +63,8 @@ pip install geopandas pandas matplotlib openpyxl
 python ward_area.py
 ```
 
+To install the packages for every program at once, run `pip install -r requirements.txt` from the main folder instead.
+
 When a program asks for the file name, type the path of a ward-boundary file, e.g. `Input-gpkg-files/kolkata_wards_141.gpkg`.
 
 Every program is interactive: it asks for its inputs one at a time in the terminal, then saves the results to an `.xlsx` file and shows its maps.
@@ -70,5 +72,9 @@ Every program is interactive: it asks for its inputs one at a time in the termin
 ## 📝 About the sample data
 
 - The input files are **GeoPackages** (`.gpkg`) of ward boundaries for 8 cities: Ahmedabad, Bengaluru, Chennai, Delhi, Hyderabad, Jaipur, Kolkata and Mumbai. Each holds the ward name or number and the ward's shape.
-- Only the Kolkata and Mumbai files have a column named `WARD`; for the others the programs ask which column holds the ward name or number. The [Input gpkg files](./Input-gpkg-files) README lists the column to use for each city.
-- Sample outputs are `.xlsx` tables and `.png` maps whose names start with the city. The commit message of each output file says which program and input created it.
+- Only the Kolkata and Mumbai files have a column named `WARD`; for the others you need to say which column holds the ward name or number. The area and perimeter programs ask for it only when there is no `WARD` column; the other four programs always ask. The [Input gpkg files](./Input-gpkg-files) README lists the column to use for each city.
+- Sample outputs are `.xlsx` tables and `.png` maps with the city in their names. The commit message of each output file says which program and input created it.
+
+## 📄 License
+
+Released under the [MIT License](./LICENSE).
